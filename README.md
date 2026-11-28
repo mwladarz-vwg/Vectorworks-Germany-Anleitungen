@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/vectorworks-germany.svg" alt="Vectorworks Germany GmbH" width="900">
+  <img src="assets/vectorworks-germany.png" alt="Vectorworks Germany GmbH" width="900">
 </div>
 
 # Vectorworks-Anleitungen
