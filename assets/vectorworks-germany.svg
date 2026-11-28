@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400">
+  <rect width="1600" height="400" fill="#ffffff"/>
+  <g fill="#111111">
+    <circle cx="300" cy="150" r="100" fill="none" stroke="#111111" stroke-width="12"/>
+    <path d="M250 110h38l26 54 25-54h38l-44 88h-38z"/>
+    <line x1="452" y1="36" x2="452" y2="258" stroke="#111111" stroke-width="9"/>
+    <text x="505" y="210" font-family="Arial Black, Arial, sans-serif" font-size="132" font-weight="900" letter-spacing="-7">VECTORWORKS</text>
+    <text x="510" y="270" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">A NEMETSCHEK COMPANY</text>
+  </g>
+  <text x="800" y="350" fill="#111111" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="74" font-weight="700"
+        letter-spacing="12">VECTORWORKS GERMANY GMBH</text>
+</svg>
